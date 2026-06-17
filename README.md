@@ -1,6 +1,4 @@
-# 💫 About Me:
-🔭 I’m currently building backend applications and exploring scalable system design<br><br>👯 I’m looking to collaborate on backend, open-source, and cybersecurity projects<br><br>🤝 I’m looking for help with distributed systems, cloud architecture, and security engineering<br><br>🌱 I’m currently learning scalable architectures, microservices, cloud technologies, and cybersecurity<br><br>💬 Ask me about C++, Data Structures & Algorithms, backend development, and cybersecurity<br><br>⚡ Fun fact: I enjoy solving complex problems and optimizing systems for performance and reliability<br>
-
+# DeveLoper </>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vishaltomar13) 
