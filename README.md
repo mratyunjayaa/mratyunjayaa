@@ -87,11 +87,11 @@
 
 # 📊 GitHub Stats
 
-<!-- <div align="center">
+ <div align="center">
 
 ![](https://streak-stats.demolab.com/?user=mratyunjayaa&theme=aura_dark&hide_border=true)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mratyunjayaa&layout=compact&theme=aura_dark&hide_border=true)
 
-</div> -->
+</div> 
 
